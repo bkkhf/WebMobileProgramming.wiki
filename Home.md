@@ -12,4 +12,4 @@ Image 1:  Which shows the adding of new Action items to  the list.
 ![Adding To Do items](WebMobileProgramming/Documentation/ICP4/todoList_Adding_Task.JPG)
 
 Image 2: Which shows the removal of items from the list.
-![Removing Items](WebMobileProgramming/Documentation/ICP4/TodoList_removing_list.JPG)
+![Removing Items](https://github.com/bkkhf/WebMobileProgramming/blob/master/Documentation/ICP4/TodoList_removing_list.JPG)
