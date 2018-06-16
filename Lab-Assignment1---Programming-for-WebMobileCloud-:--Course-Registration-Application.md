@@ -23,7 +23,10 @@
 ![Registration Success](https://github.com/bkkhf/WebMobileProgramming/blob/master/Documentation/LabAssignmentWeb_1/Images/registrationSuccess.JPG)
 
 #### Video URL- demo of the Work:
-![Demo URL](https://youtu.be/udu-0yqlZ6Y )
+(https://youtu.be/udu-0yqlZ6Y )
 
 #### GitHub Link:
 https://github.com/bkkhf/WebMobileProgramming/tree/master/Source/LabAssignmentWeb_1 
+
+#### Documentation Link:
+https://github.com/bkkhf/WebMobileProgramming/blob/master/Documentation/LabAssignmentWeb_1/Documentation.pdf 
