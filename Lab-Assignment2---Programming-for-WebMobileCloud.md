@@ -64,6 +64,6 @@ D3.js file code snippet:
 
 ![](https://github.com/bkkhf/WebMobileProgramming/blob/master/Documentation/LabAssignmentWeb_2/twitterImages/collapseExpand.JPG)
 
-Documentation Link:
+Documentation Link: https://github.com/bkkhf/WebMobileProgramming/blob/master/Documentation/LabAssignmentWeb_2/Documentation.pdf 
 
-Youtube Video Link: 
+Youtube Video Link: https://youtu.be/mg9td61lgEw 
